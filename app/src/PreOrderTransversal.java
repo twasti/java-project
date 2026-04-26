@@ -24,7 +24,7 @@ public class PreOrderTransversal
         myTree.setLeft(myTree1);
 
         MyTree myTree2 = new MyTree(3);
-        myTree2.setRight(new MyTree(6));
+        myTree2.setRight(new   MyTree(6));
 
         myTree.setRight(myTree2);
 
